@@ -13,6 +13,24 @@
         </option>
         <option name="resolveExternalAnnotations" value="true" />
       </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/fabric-26.3" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/fabric-26.3" />
+          </set>
+        </option>
+        <option name="resolveExternalAnnotations" value="true" />
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/fabric-26.4" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/fabric-26.4" />
+          </set>
+        </option>
+        <option name="resolveExternalAnnotations" value="true" />
+      </GradleProjectSettings>
     </option>
   </component>
 </project>
